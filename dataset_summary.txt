@@ -1,0 +1,65 @@
+DATASET SUMMARY
+=========================
+
+Dataset Shape: (918, 17)
+
+Column Names:
+Index(['age', 'trestbps', 'chol', 'fbs', 'thalch', 'exang', 'oldpeak',
+       'target', 'sex_Male', 'dataset_Hungary', 'dataset_Switzerland',
+       'dataset_VA Long Beach', 'cp_atypical angina', 'cp_non-anginal',
+       'cp_typical angina', 'restecg_normal', 'restecg_st-t abnormality'],
+      dtype='object')
+
+Data Types:
+age                         float64
+trestbps                    float64
+chol                        float64
+fbs                            bool
+thalch                      float64
+exang                          bool
+oldpeak                     float64
+target                        int64
+sex_Male                       bool
+dataset_Hungary                bool
+dataset_Switzerland            bool
+dataset_VA Long Beach          bool
+cp_atypical angina             bool
+cp_non-anginal                 bool
+cp_typical angina              bool
+restecg_normal                 bool
+restecg_st-t abnormality       bool
+dtype: object
+
+Missing Values:
+age                         0
+trestbps                    0
+chol                        0
+fbs                         0
+thalch                      0
+exang                       0
+oldpeak                     0
+target                      0
+sex_Male                    0
+dataset_Hungary             0
+dataset_Switzerland         0
+dataset_VA Long Beach       0
+cp_atypical angina          0
+cp_non-anginal              0
+cp_typical angina           0
+restecg_normal              0
+restecg_st-t abnormality    0
+dtype: int64
+
+Duplicate Rows:
+0
+
+Statistical Summary:
+              age    trestbps        chol      thalch     oldpeak      target
+count  918.000000  918.000000  918.000000  918.000000  918.000000  918.000000
+mean    53.510893  131.728758  207.065223  137.699346    0.845534    0.553377
+std      9.432617   16.914354   91.627538   25.124489    1.022994    0.497414
+min     28.000000   90.000000   43.875000   66.000000   -2.250000    0.000000
+25%     47.000000  120.000000  177.250000  120.000000    0.000000    0.000000
+50%     54.000000  130.000000  223.000000  140.000000    0.500000    1.000000
+75%     60.000000  140.000000  267.000000  155.750000    1.500000    1.000000
+max     77.000000  170.000000  400.875000  202.000000    3.750000    1.000000
